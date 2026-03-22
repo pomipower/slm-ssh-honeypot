@@ -1,0 +1,9 @@
+torchvision==0.25.0
+transformers
+datasets
+trl
+peft
+bitsandbytes
+accelerate
+unsloth_zoo
+unsloth @ git+https://github.com/unslothai/unsloth.git
